@@ -46,11 +46,14 @@ tools:        [Git, Docker, Linux, VS Code]
 
 | | Project | Description | Stack |
 |---|---------|-------------|-------|
-| 🥇 | **Nasbyar (نصب‌یار)** | Automated Windows software installer with AI-powered search. **Khwarizmi National Award Winner.** | `Python` `Flask` `Selenium` `OpenAI` |
-| 🥈 | **CMDX Terminal** | Web-based terminal emulator with real command execution + AI assistant. | `Flask` `JavaScript` `jQuery` `OpenAI` |
-| 🤖 | **Bale Chat Bot** | Chat bot with OpenAI API + web admin panel. | `Flask` `SQLite` `OpenAI` |
-| 🕸️ | **Job Scraper** | Automated freelance job listings collector. | `Selenium` `BeautifulSoup` |
-| 🛒 | **Digikala Scraper** | Product data collector for Digikala marketplace. | `Selenium` `BeautifulSoup` |
+| 🥇 | [**Nasbyar (نصب‌یار)**](https://github.com/m-Researcher-Dev/nasb-yar) | Automated Windows software installer with AI-powered search. **Khwarizmi National Award Winner.** | `Python` `Flask` `Selenium` `OpenAI` |
+| 🥈 | [**CMDX Terminal**](https://github.com/m-Researcher-Dev/cmdx) | Web-based terminal emulator with real command execution + AI assistant. | `Flask` `JavaScript` `jQuery` `OpenAI` |
+| 🚀 | **DORJ** *(private)* | Smart Windows app store & auto-installer platform: FastAPI backend + native C++/wxWidgets desktop client with a server-driven install engine. | `Python` `FastAPI` `SQLite` `C++` `wxWidgets` |
+| 🤖 | [**Bale Chat Bot**](https://github.com/m-Researcher-Dev/bale-chat-bot) | Chat bot with OpenAI API + web admin panel. | `Flask` `SQLite` `OpenAI` |
+| 🕸️ | [**Job Scraper**](https://github.com/m-Researcher-Dev/web-scraper-for-freelance-jobs) | Automated freelance job listings collector. | `Selenium` `BeautifulSoup` |
+| 🛒 | [**Digikala Scraper**](https://github.com/m-Researcher-Dev/digikala-scraper) | Product data collector for Digikala marketplace. | `Selenium` `BeautifulSoup` |
+| 💻 | [**Digikala Laptop Scraper**](https://github.com/m-Researcher-Dev/digikala-playwright-scraper) | Playwright scraper for Digikala laptop listings with a Streamlit UI. | `Python` `Playwright` `Streamlit` |
+| ✍️ | [**ContentMaster**](https://github.com/m-Researcher-Dev/ContentMaster) | AI-powered channel content generator for Rubika: captions, images, subscriptions and admin panel. | `Python` `AI` `Bots` |
 
 ---
 
