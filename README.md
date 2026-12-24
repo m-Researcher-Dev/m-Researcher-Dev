@@ -53,7 +53,7 @@ A Windows CMD simulator with a graphical interface, command suggestions, and an 
 ### 🤖 ContentMaster
 **AI-Assisted Rubika Channel Workflow**
 
-A channel-management and content-generation bot with AI-assisted captions, media workflows, subscriptions, and administration.
+A public project overview for a Rubika content workflow bot. The repository documents the product; its implementation is maintained separately.
 
 [Explore repository →](https://github.com/m-Researcher-Dev/ContentMaster)
 
