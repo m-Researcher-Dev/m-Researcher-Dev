@@ -79,10 +79,12 @@ Two implementations exploring laptop-listing extraction: an earlier Selenium ver
 </td>
 <td width="50%" valign="top">
 
-### 📰 News Scraper
-**Research & News Collection**
+### 🕸️ Freelance Scraper
+**Web Data Collection**
 
-A private project for collecting, filtering, and processing news from configurable sources.
+A Python tool for collecting web-design project listings from Ponisha and Karlancer.
+
+[Explore repository →](https://github.com/m-Researcher-Dev/web-scraper-for-freelance-jobs)
 
 </td>
 </tr>
