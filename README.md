@@ -1,115 +1,90 @@
+<!--
+  GitHub profile README
+  Keep this page focused on real projects, current interests, and verifiable work.
+-->
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=42&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=80&lines=Mohammad+Javad+Izadi" alt="Name" />
+# Mohammad Javad Izadi
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=700&color=8B949E&center=true&vCenter=true&width=750&height=40&lines=Python+Backend+Developer;Flask+%C2%B7+FastAPI+%C2%B7+REST+APIs;Building+Reliable+Backend+Systems" alt="Roles" />
+**Computer Science Student · Python Developer · Cybersecurity & Systems**
 
-<br><br>
+Building practical software, exploring how systems work, and learning to make them more secure and reliable.
 
-[![GitHub](https://img.shields.io/badge/-m--Researcher--Dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m-Researcher-Dev)
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadjavadizadi86@gmail.com)
+[GitHub](https://github.com/m-Researcher-Dev) · [Email](mailto:mohammadjavadizadi86@gmail.com)
 
 </div>
 
 ---
 
-### `$ whoami`
+## About
 
-```yaml
-name:     Mohammad Javad Izadi
-role:     Python Backend Developer & Security Enthusiast
-award:    Khwarizmi National Youth Festival - National Rank Winner 🥇
-focus:    [Backend Systems, REST APIs, Automation, Cybersecurity]
-status:   Building · Learning · Shipping
-```
+I'm a Computer Science student interested in software engineering, operating systems, networking, and cybersecurity.
 
-I build backend systems from the ground up — designing APIs, working with databases, and turning complex logic into reliable services. I prefer understanding how things work under the hood rather than just using frameworks.
+Most of my hands-on work has been with Python: building backend services, automation tools, and applications that connect different parts of a system. I enjoy understanding the underlying mechanisms—not just making the code work.
+
+My current focus is **cybersecurity, Linux, networking, and secure systems**. I also continue to build software projects as a way to apply what I learn.
+
+## Featured Project
+
+### [DORJ — Windows Software Distribution & Installation](https://github.com/m-Researcher-Dev/dorj-view)
+
+A Windows application platform designed to help users discover, download, install, and manage software through a client–server architecture.
+
+- Native Windows desktop client built with **C++17 and wxWidgets**
+- **FastAPI** backend and a server-driven installation workflow
+- Hardware-aware software selection and controlled installation execution
+- Online and local/free usage modes in the client
+
+DORJ grew out of **Nasb-Yar (نصب‌یار)**, the earlier iteration of the same product journey. Nasb-Yar received **3rd Place nationally at the Young Khwarizmi Festival 1404 (Computer Science)**. It is part of DORJ's history, rather than a separate current product.
+
+[ DORJ public showcase ](https://github.com/m-Researcher-Dev/dorj-view) · [ Nasb-Yar project history ](https://github.com/m-Researcher-Dev/nasb-yar)
+
+> The public showcase documents the product. The proprietary backend and development code are not published in this repository.
+
+## Other Projects
+
+| Project | What it does | Technologies |
+|---|---|---|
+| [CMDX](https://github.com/m-Researcher-Dev/cmdx) | A Windows command-prompt simulator with a graphical interface, command execution, and an AI assistant. | Python, Flask, JavaScript |
+| [ContentMaster](https://github.com/m-Researcher-Dev/ContentMaster) | A Rubika channel-content bot with AI-assisted writing, media captions, subscriptions, and administration features. | Python, SQLite, async |
+| [Bale Chat Bot](https://github.com/m-Researcher-Dev/bale-chat-bot) | A multi-thread AI chat bot with separate conversation histories, quotas, persistence, and admin tools. | Python, Balethon, SQLite, GapGPT |
+| [Digikala Playwright Scraper](https://github.com/m-Researcher-Dev/digikala-playwright-scraper) | A laptop-listing scraper with a Streamlit interface and Excel export. | Python, Playwright, Streamlit |
+| [Freelance Job Scraper](https://github.com/m-Researcher-Dev/web-scraper-for-freelance-jobs) | Collects website-design project listings from freelance marketplaces. | Python, Requests, BeautifulSoup |
+
+## Technical Toolkit
+
+**Programming:** Python · C++ · JavaScript
+
+**Backend & Data:** FastAPI · Flask · REST APIs · SQLite · SQL
+
+**Automation & Data Collection:** Playwright · Selenium · BeautifulSoup
+
+**Systems & Networking:** Linux · Windows automation · TCP/IP · DNS · DHCP
+
+**Tools:** Git · GitHub · VS Code
+
+These technologies reflect tools used across my projects and practical learning—not a claim of equal proficiency in every area.
+
+## Current Focus
+
+- Cybersecurity fundamentals and hands-on labs
+- Linux, networking, and operating-system concepts
+- Secure application and system design
+- Building and testing practical software
+
+## Recognition
+
+**3rd Place nationally — Young Khwarizmi Festival 1404, Computer Science**
+
+Awarded for the Nasb-Yar project, the earlier version of the product that evolved into DORJ.
 
 ---
-
-### `$ cat stack.txt`
-
-```yaml
-languages:    [Python, SQL, JavaScript, Bash]
-frameworks:   [Flask, FastAPI]
-databases:    [SQLite, SQL]
-api:          [REST, JSON, Socket Programming]
-automation:   [Selenium, Playwright, BeautifulSoup, PyAutoGUI]
-ai:           [OpenAI API, LLM, RAG, Prompt Engineering]
-security:     [Network+, LPIC-1, CEH (In Progress)]
-tools:        [Git, Docker, Linux, VS Code]
-```
-
----
-
-### `$ ls projects/`
-
-| | Project | Description | Stack |
-|---|---------|-------------|-------|
-| 🥇 | [**Nasbyar (نصب‌یار)**](https://github.com/m-Researcher-Dev/nasb-yar) | Automated Windows software installer with AI-powered search. **Khwarizmi National Award Winner.** | `Python` `Flask` `Selenium` `OpenAI` |
-| 🥈 | [**CMDX Terminal**](https://github.com/m-Researcher-Dev/cmdx) | Web-based terminal emulator with real command execution + AI assistant. | `Flask` `JavaScript` `jQuery` `OpenAI` |
-| 🚀 | **DORJ** *(private)* | Smart Windows app store & auto-installer platform: FastAPI backend + native C++/wxWidgets desktop client with a server-driven install engine. | `Python` `FastAPI` `SQLite` `C++` `wxWidgets` |
-| 🤖 | [**Bale Chat Bot**](https://github.com/m-Researcher-Dev/bale-chat-bot) | Chat bot with OpenAI API + web admin panel. | `Flask` `SQLite` `OpenAI` |
-| 🕸️ | [**Job Scraper**](https://github.com/m-Researcher-Dev/web-scraper-for-freelance-jobs) | Automated freelance job listings collector. | `Selenium` `BeautifulSoup` |
-| 🛒 | [**Digikala Scraper**](https://github.com/m-Researcher-Dev/digikala-scraper) | Product data collector for Digikala marketplace. | `Selenium` `BeautifulSoup` |
-| 💻 | [**Digikala Laptop Scraper**](https://github.com/m-Researcher-Dev/digikala-playwright-scraper) | Playwright scraper for Digikala laptop listings with a Streamlit UI. | `Python` `Playwright` `Streamlit` |
-| ✍️ | [**ContentMaster**](https://github.com/m-Researcher-Dev/ContentMaster) | AI-powered channel content generator for Rubika: captions, images, subscriptions and admin panel. | `Python` `AI` `Bots` |
-
----
-
-### `$ stats --live`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=m-Researcher-Dev&show_icons=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
-<img height="165" src="https://streak-stats.demolab.com/?user=m-Researcher-Dev&background=0d1117&ring=58A6FF&fire=58A6FF&currStreakNum=ffffff&currStreakLabel=58A6FF&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&hide_border=true" alt="GitHub Streak" />
+[GitHub Profile](https://github.com/m-Researcher-Dev) · [Get in touch](mailto:mohammadjavadizadi86@gmail.com)
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=m-Researcher-Dev&bg_color=0d1117&color=58A6FF&line=58A6FF&point=ffffff&area=true&hide_border=true&area_color=1F6FEB" alt="Activity Graph" />
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=m-Researcher-Dev&theme=algolia&no-frame=true&no-bg=true&row=1&column=6&margin-w=10&margin-h=10" alt="Trophies" />
-
-</div>
-
----
-
-### `$ ./snake --contribution`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m-Researcher-Dev/m-Researcher-Dev/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m-Researcher-Dev/m-Researcher-Dev/output/github-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/m-Researcher-Dev/m-Researcher-Dev/output/github-snake.svg" width="100%" />
-</picture>
-
-</div>
-
----
-
-### `$ cat currently.txt`
-
-```text
-🔭 Building     → Backend systems with Flask + FastAPI
-🌱 Learning     → Cybersecurity (CEH) · Network Security · Async patterns
-🤖 Researching  → LLM integration · Security Automation
-🎯 Goal         → Build secure and reliable systems
-```
-
----
-
-### `$ contact`
-
-<div align="center">
-
-<a href="mailto:mohammadjavadizadi86@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/m-Researcher-Dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br><br>
-
-<sub>Persian (Native) · English (Intermediate)</sub>
-
-<br><br>
-
-**`$ echo "Keep building."`**
+*Keep learning. Keep building.*
 
 </div>
