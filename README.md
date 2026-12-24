@@ -2,7 +2,10 @@
 
 <img src="assets/portfolio-banner.svg" alt="Mohammad Javad Izadi — Engineering Portfolio" width="100%">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Computer+Science+Student;Python+Developer;Cybersecurity+%26+Systems;Building+%C2%B7+Learning+%C2%B7+Securing" alt="Animated role and focus" />
+
 [![GitHub](https://img.shields.io/badge/GitHub-m--Researcher--Dev-181717?style=for-the-badge&logo=github)](https://github.com/m-Researcher-Dev)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadjavadizadi86@gmail.com)
 [![Python](https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Focus](https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Systems-6C5CE7?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/m-Researcher-Dev)
 
@@ -28,7 +31,7 @@ My work includes Windows software, automation, backend services, web data collec
 ### 📦 DORJ
 **Smart Windows Software Distribution**
 
-The evolution of Nasb-Yar: a Windows software discovery, distribution, and installation platform with a native desktop client and a separate backend.
+The evolution of Nasb-Yar: a Windows software discovery, distribution, and installation platform with a native desktop client and a separate backend. The award-winning predecessor and its history are documented in [Nasb-Yar](https://github.com/m-Researcher-Dev/nasb-yar).
 
 [Explore the public showcase →](https://github.com/m-Researcher-Dev/dorj-view)
 
